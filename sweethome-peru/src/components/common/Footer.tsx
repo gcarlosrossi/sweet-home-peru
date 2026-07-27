@@ -3,7 +3,7 @@ import { Mail, MapPin, Phone } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { BRAND, CONTACT, NAV_LINKS } from '@/constants/brand';
 import { images } from '@/assets/images';
-import { FacebookIcon, InstagramIcon, LinkedinIcon } from '@/components/common/SocialIcons';
+import { FacebookIcon } from '@/components/common/SocialIcons';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -72,24 +72,7 @@ export function Footer() {
             >
               <FacebookIcon size={18} />
             </a>
-            <a
-              href={CONTACT.social.instagram}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram de Sweet Home Perú"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand-sky"
-            >
-              <InstagramIcon size={18} />
-            </a>
-            <a
-              href={CONTACT.social.linkedin}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn de Sweet Home Perú"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-brand-sky"
-            >
-              <LinkedinIcon size={18} />
-            </a>
+           
           </div>
         </div>
       </Container>
@@ -97,7 +80,7 @@ export function Footer() {
       <div className="border-t border-white/10 py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-white/60 md:flex-row">
           <p>
-            © {year} {BRAND.name}. Todos los derechos reservados.
+            © {year} HeadLesslabs. Todos los derechos reservados.
           </p>
           <p>{BRAND.taglineInstitucional}</p>
         </Container>

@@ -2,10 +2,16 @@ import type {
   CoreValue,
   GalleryImage,
   Service,
-  Stat,
   Testimonial,
   TimelineEntry,
 } from '@/types';
+import {
+  HeartHandshake,
+  Users,
+  ShieldCheck,
+  HandHeart,
+} from 'lucide-react';
+
 import { images } from '@/assets/images';
 
 /**
@@ -196,12 +202,35 @@ export const SERVICES: Service[] = [
     icon: 'Cake',
   },
 ];
-
+/*
 export const STATS: Stat[] = [
   { label: 'Años de experiencia', value: 12, suffix: '+' },
   { label: 'Residentes acompañados', value: 350, suffix: '+' },
   { label: 'Profesionales especializados', value: 40, suffix: '+' },
   { label: 'Atención continua', value: 24, suffix: '/7' },
+];
+*/
+export const STATS = [
+  {
+    label: 'Atención Humanizada',
+    icon: HeartHandshake,
+    description: 'Cuidado cercano y personalizado.',
+  },
+  {
+    label: 'Equipo Especializado',
+    icon: Users,
+    description: 'Profesionales comprometidos con tu bienestar.',
+  },
+  {
+    label: 'Seguridad y Bienestar',
+    icon: ShieldCheck,
+    description: 'Espacios seguros y confortables.',
+  },
+  {
+    label: 'Acompañamiento Familiar',
+    icon: HandHeart,
+    description: 'Siempre cerca de quienes más importan.',
+  },
 ];
 
 export const TIMELINE: TimelineEntry[] = [

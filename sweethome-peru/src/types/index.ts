@@ -20,8 +20,10 @@ export interface CoreValue {
 
 export interface Stat {
   label: string;
-  value: number;
+  value?: number;
   suffix?: string;
+  icon?: React.ReactNode;
+  description?: string;
 }
 
 export interface TimelineEntry {

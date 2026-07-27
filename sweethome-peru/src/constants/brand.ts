@@ -12,17 +12,14 @@ export const BRAND = {
 } as const;
 
 export const CONTACT = {
-  phone: '+51 999 999 999',
-  whatsapp: '51999999999',
-  email: 'contacto@sweethomeperu.com',
+  phone: '(01) 3680380 - 990214860',
+  whatsapp: '51975222941',
+  email: 'contactanos@sweethome-peru.com',
   address: 'Lima, Perú',
   mapsEmbed:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.0!2d-77.0428!3d-12.0464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAyJzQ3LjAiUyA3N8KwMDInMzQuMSJX!5e0!3m2!1ses!2spe!4v0',
   social: {
-    facebook: 'https://facebook.com/sweethomeperu',
-    instagram: 'https://instagram.com/sweethomeperu',
-    linkedin: 'https://linkedin.com/company/sweethomeperu',
-    tiktok: 'https://tiktok.com/@sweethomeperu',
+    facebook: 'https://www.facebook.com/SweetHomeCasaDeReposo'
   },
 } as const;
 
