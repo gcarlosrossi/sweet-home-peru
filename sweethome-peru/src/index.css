@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ */
+/* Sweet Home Perú — Design Tokens                                     */
+/* Fuente: /Lineamientos/Guia_Identidad_Visual.md                      */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* Colores corporativos */
+  --color-brand-deep: #1f4e79; /* Azul Profundo */
+  --color-brand-sky: #4aa3d8; /* Azul Cielo */
+  --color-brand-light: #a9d8f3; /* Celeste Claro */
+  --color-brand-sage: #8fbfa8; /* Verde Salvia */
+  --color-brand-mint: #f2faf7; /* Verde Menta */
+  --color-brand-ivory: #fafbfc; /* Blanco Marfil */
+  --color-brand-gray: #6b7280; /* Gris Profesional */
+  --color-brand-deep-dark: #16324a;
+
+  /* Tipografía */
+  --font-heading: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Ritmo */
+  --radius-card: 16px;
+  --radius-button: 12px;
+
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-marquee: marquee 32s linear infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-brand-ivory text-brand-deep-dark font-body antialiased;
+    font-feature-settings: 'ss01' on;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  ::selection {
+    background: var(--color-brand-sky);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand-sky);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .container-shp {
+    @apply mx-auto w-full max-w-[1440px] px-6 md:px-10 xl:px-16;
+  }
+}
+
+/* Lenis smooth scroll helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
